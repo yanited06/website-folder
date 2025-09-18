@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+Double+Pica:ital@0;1&family=Sriracha&display=swap');
+
+body {
+    margin: 0;
+    font-family: "IM Fell Double Pica", serif;
+    background-color: #023059;
+    color: #E6EAF6;
+  
+  }
+  header {
+    background-color: #0077b6;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  header h1 {
+    margin: 0;
+    font-family: "Sriracha", cursive;
+    font-size: 24px;
+  }
+  nav {
+    display: flex;
+    gap: 15px;
+  }
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .logo img {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+  }
+  main {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+   
+  }
+  .content {
+    flex: 1 1 40%;
+    padding: 10px;
+    font-size: 25px;
+    background-color: #043461;
+  }
+  .images {
+    flex: 1 1 55%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-right: -732px;
+  }
+  .images img {
+    width: 45%;
+    height: auto;
+    border-radius: 8px;
+  }
+  footer {
+    background-color: #0077b6;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+ 
